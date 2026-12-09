@@ -2,8 +2,6 @@
 # CRITICAL: Never commit credentials!
 
 # Environment files with secrets
-.env
-.env.local
 .env.*.local
 *.env
 
@@ -39,7 +37,6 @@ logs/
 *.ckpt
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -73,3 +70,5 @@ instance_history/
 branch_structure.json
 temp_auto_push.bat
 temp_interactive_push.bat
+config.bat
+node_modules

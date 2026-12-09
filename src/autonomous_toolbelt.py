@@ -731,6 +731,8 @@ if __name__ == "__main__":
     import uvicorn
     import importlib.util
     
+import utils.transport
+import utils.session
     logger.info("🚀 AION Autonomous Co-Creator System Starting...")
     logger.info("🔓 System Access: UNRESTRICTED")
     logger.info("🎯 Autonomy Level: FULL")
